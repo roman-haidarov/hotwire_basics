@@ -162,16 +162,16 @@ GEM
     drb (2.2.3)
     erb (6.0.1)
     erubi (1.13.1)
-    falcon (0.52.4)
+    falcon (0.53.1)
       async
       async-container (~> 0.20)
       async-container-supervisor (~> 0.6)
       async-http (~> 0.75)
       async-http-cache (~> 0.4)
-      async-service (~> 0.10)
+      async-service (~> 0.16)
       bundler
       localhost (~> 1.1)
-      openssl (~> 3.0)
+      openssl (>= 3.0)
       protocol-http (~> 0.31)
       protocol-rack (~> 0.7)
       samovar (~> 2.3)
@@ -232,8 +232,11 @@ GEM
     nio4r (2.7.5)
     nokogiri (1.19.0-aarch64-linux-gnu)
       racc (~> 1.4)
-    openssl (3.3.2)
+    nokogiri (1.19.0-x86_64-linux-gnu)
+      racc (~> 1.4)
+    openssl (4.0.0)
     pg (1.6.3-aarch64-linux)
+    pg (1.6.3-x86_64-linux)
     pp (0.6.3)
       prettyprint
     prettyprint (0.2.0)
@@ -369,6 +372,7 @@ GEM
 
 PLATFORMS
   aarch64-linux
+  x86_64-linux
 
 DEPENDENCIES
   actioncable-next
@@ -380,7 +384,7 @@ DEPENDENCIES
   async-redis (~> 0.13.1)
   bcrypt (~> 3.1.20)
   bootsnap
-  falcon (~> 0.52.4)
+  falcon (~> 0.53.1)
   importmap-rails
   pg (~> 1.6)
   propshaft
