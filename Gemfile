@@ -4,7 +4,7 @@ ruby '3.3.10'
 
 gem 'actioncable-next'
 gem 'async-cable', '~> 0.3.0'
-gem 'async-http', '~> 0.92.1'
+gem 'async-http', '~> 0.93.0'
 gem 'async-job', '~> 0.11.1'
 gem 'async-job-adapter-active_job', '~> 0.18.3'
 gem 'async-job-processor-redis', '~> 0.3.1'
