@@ -1,0 +1,213 @@
+/* app/assets/stylesheets/users.css */
+
+/* User Card Styling */
+.user-card {
+  background: var(--accent-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-info div {
+  margin-bottom: 0.5rem;
+}
+
+.user-info div:last-child {
+  margin-bottom: 0;
+}
+
+.user-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+  align-items: stretch;
+}
+
+/* Button Styling - унифицированный стиль для <a> и <button> */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+  line-height: 1;
+  font-family: inherit;
+  box-sizing: border-box;
+  min-width: 80px;
+}
+
+/* Убираем стили Simple.css для наших кнопок */
+a.btn,
+button.btn,
+input[type="submit"].btn {
+  color: inherit !important;
+  text-decoration: none !important;
+  margin: 0 !important;
+  padding: 0.6rem 1.2rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  border: none !important;
+}
+
+.btn-edit {
+  background: #f59e0b !important;
+  color: #000 !important;
+}
+
+.btn-edit:hover {
+  background: #d97706 !important;
+}
+
+.btn-delete {
+  background: #dc2626 !important;
+  color: white !important;
+}
+
+.btn-delete:hover {
+  background: #b91c1c !important;
+}
+
+.btn-primary {
+  background: #f59e0b !important;
+  color: #000 !important;
+  padding: 0.75rem 1.5rem !important;
+  font-size: 1rem;
+  min-width: auto;
+}
+
+.btn-primary:hover {
+  background: #d97706 !important;
+}
+
+/* Form Styling */
+.user-form {
+  background: var(--accent-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.user-form input[type="text"],
+.user-form input[type="email"],
+.user-form input[type="password"] {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+/* Edit Form (inline) */
+.edit-form {
+  background: var(--accent-bg);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.edit-form h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.edit-form input {
+  margin-bottom: 0.75rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.btn-success,
+input[type="submit"].btn-success {
+  background: #16a34a !important;
+  color: white !important;
+  padding: 0.6rem 1.2rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  border: none !important;
+  min-width: 80px !important;
+}
+
+.btn-success:hover,
+input[type="submit"].btn-success:hover {
+  background: #15803d !important;
+}
+
+.btn-cancel,
+a.btn-cancel {
+  background: #6b7280 !important;
+  color: white !important;
+  padding: 0.6rem 1.2rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  border: none !important;
+  min-width: 80px !important;
+  text-decoration: none !important;
+}
+
+.btn-cancel:hover,
+a.btn-cancel:hover {
+  background: #4b5563 !important;
+}
+
+/* Users List */
+#users {
+  margin-top: 2rem;
+}
+
+/* Error Messages */
+.error-messages {
+  background: #fee;
+  border: 1px solid #fcc;
+  border-radius: 5px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.error-messages h4 {
+  margin-top: 0;
+  color: #c00;
+}
+
+.error-messages ul {
+  margin: 0.5rem 0 0 0;
+  padding-left: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .user-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .user-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

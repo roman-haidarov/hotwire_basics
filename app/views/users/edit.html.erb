@@ -1,12 +1,27 @@
-<% content_for :title, "Editing user" %>
+<%= turbo_frame_tag dom_id(@user, :edit) do %>
+  <div class="edit-form">
+    <h3>Edit User</h3>
+    
+    <%= form_with(model: @user, html: { autocomplete: "off" }) do |form| %>
+      <% if @user.errors.any? %>
+        <div class="error-messages">
+          <h4><%= pluralize(@user.errors.count, "error") %> prohibited this user from being saved:</h4>
+          <ul>
+            <% @user.errors.each do |error| %>
+              <li><%= error.full_message %></li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
 
-<h1>Editing user</h1>
+      <%= form.text_field :name, placeholder: "Name", autocomplete: "off" %>
+      <%= form.email_field :email, placeholder: "Email", autocomplete: "off" %>
+      <%= form.password_field :password, placeholder: "Password (leave blank to keep current)", autocomplete: "new-password" %>
 
-<%= render "form", user: @user %>
-
-<br>
-
-<div>
-  <%= link_to "Show this user", @user %> |
-  <%= link_to "Back to users", users_path %>
-</div>
+      <div class="form-actions">
+        <%= form.submit "Update User", class: "btn btn-success" %>
+        <%= link_to "Cancel", users_path, data: { turbo_frame: "_top" }, class: "btn btn-cancel" %>
+      </div>
+    <% end %>
+  </div>
+<% end %>
