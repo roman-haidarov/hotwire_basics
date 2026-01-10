@@ -1,0 +1,12 @@
+<%= turbo_frame_tag "new_user_modal" do %>
+<% content_for :title, "New user" %>
+<h1>New user</h1>
+
+<%= render "form", user: @user %>
+<% end %>
+
+<br>
+
+<div>
+  <%= link_to "Back to users", users_path %>
+</div>
