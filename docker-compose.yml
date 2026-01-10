@@ -3,7 +3,7 @@ version: '3.8'
 services:
   app:
     build: .
-    command: bundle exec rails s -b 0.0.0.0 -p ${APP_PORT}
+    command: bundle exec falcon serve -b http://0.0.0.0:${APP_PORT} --count ${FORKS:-1}
     # command: bundle exec falcon serve -b http://0.0.0.0:${APP_PORT} --count ${FORKS:-1}
     # command: tail -f /dev/null
     volumes:
