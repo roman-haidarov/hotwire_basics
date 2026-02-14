@@ -11,7 +11,7 @@ gem 'async-job-processor-redis', '~> 0.3.1'
 gem 'async-redis', '~> 0.13.1'
 gem 'bootsnap', require: false
 gem 'importmap-rails'
-gem 'falcon', '~> 0.52.4'
+gem 'falcon', '~> 0.54.2'
 gem 'pg', '~> 1.6'
 gem 'propshaft'
 gem 'redis', '~> 5.0'
