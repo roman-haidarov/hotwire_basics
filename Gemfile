@@ -19,7 +19,7 @@ gem 'stimulus-rails'
 gem 'turbo-rails'
 
 group :preload do
-  gem 'bcrypt', '~> 3.1.20'
+  gem 'bcrypt', '~> 3.1.22'
   gem 'rails', '~> 8.1.2'
 end
 
