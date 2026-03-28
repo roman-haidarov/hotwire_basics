@@ -20,7 +20,7 @@ gem 'turbo-rails'
 
 group :preload do
   gem 'bcrypt', '~> 3.1.20'
-  gem 'rails', '~> 8.1.2'
+  gem 'rails', '~> 8.1.3'
 end
 
 group :development, :test do
